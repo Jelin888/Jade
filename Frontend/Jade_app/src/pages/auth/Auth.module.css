@@ -1,0 +1,102 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-xl);
+  background: radial-gradient(ellipse at center, rgba(108,99,255,0.08) 0%, transparent 60%);
+}
+
+.card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
+  width: 100%;
+  max-width: 440px;
+  box-shadow: var(--shadow-lg);
+  animation: slideUp 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.logo { font-size: 2.5rem; display: block; margin-bottom: var(--space-md); }
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.subtitle { font-size: 0.875rem; color: var(--text-secondary); }
+
+.errorBanner {
+  background: rgba(255, 101, 132, 0.1);
+  border: 1px solid rgba(255, 101, 132, 0.3);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  color: var(--accent);
+  margin-bottom: var(--space-lg);
+}
+
+.form { display: flex; flex-direction: column; gap: var(--space-lg); }
+
+.inputError {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(255, 101, 132, 0.15) !important;
+}
+
+.fieldError {
+  font-size: 0.75rem;
+  color: var(--accent);
+  margin-top: var(--space-xs);
+}
+
+.forgotRow { display: flex; justify-content: flex-end; margin-top: -var(--space-sm); }
+
+.forgotLink {
+  font-size: 0.8rem;
+  color: var(--primary-light);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+.forgotLink:hover { color: var(--primary); }
+
+.switchText {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: var(--space-xl);
+}
+
+.switchLink {
+  color: var(--primary-light);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+.switchLink:hover { color: var(--primary); }
+
+.successBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-md);
+  padding: var(--space-xl) 0;
+  color: var(--text-secondary);
+}
+.successBox span { font-size: 3rem; }
+.successBox h3   { font-size: 1.2rem; font-weight: 700; color: var(--text-primary); }
+.successBox p    { font-size: 0.875rem; line-height: 1.6; }
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}

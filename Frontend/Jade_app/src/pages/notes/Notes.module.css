@@ -1,0 +1,71 @@
+.page { padding-bottom: var(--space-3xl); }
+
+.pageHeader {
+  padding: 6.5rem 0 2.5rem;
+  background: radial-gradient(ellipse at top, rgba(13, 148, 136, 0.08) 0%, transparent 70%);
+  margin-bottom: var(--space-xl);
+}
+
+.title { font-size: clamp(1.5rem, 4vw, 2.75rem); font-weight: 800; color: var(--text-primary); margin-bottom: var(--space-xs); }
+.desc  { font-size: 0.95rem; color: var(--text-secondary); max-width: 500px; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+.sidebar { /* NoteFilter handles sticky */ }
+
+.main { display: flex; flex-direction: column; gap: var(--space-md); }
+
+.resultCount { font-size: 0.85rem; color: var(--text-muted); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-lg);
+}
+
+.emptyState {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: var(--space-md);
+  padding: var(--space-2xl);
+  text-align: center;
+  color: var(--text-muted);
+}
+.emptyState span { font-size: 2.5rem; }
+.emptyState h3   { font-size: 1.1rem; font-weight: 600; color: var(--text-secondary); }
+.emptyState p    { font-size: 0.875rem; }
+
+.errorMsg {
+  padding: var(--space-lg);
+  background: rgba(255,101,132,0.08);
+  border: 1px solid rgba(255,101,132,0.2);
+  border-radius: var(--radius-lg);
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+.offlineNotice {
+  padding: var(--space-md) var(--space-lg);
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-radius: var(--radius-md);
+  color: #f59e0b;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+}
+
+@media (max-width: 900px) {
+  .pageHeader { padding: 5rem 0 1.5rem; margin-bottom: var(--space-lg); }
+  .layout { grid-template-columns: 1fr; gap: var(--space-lg); }
+  .grid { grid-template-columns: repeat(2, 1fr); gap: var(--space-md); }
+}
+
+@media (max-width: 600px) {
+  .pageHeader { padding: 4.5rem 0 1.25rem; }
+  .grid { grid-template-columns: 1fr; }
+}

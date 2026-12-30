@@ -10,13 +10,14 @@ const transporter = nodemailer.createTransport({
   },
 });
 
-export const sendEmail = async ({ to, subject, text, html }) => {
+export const sendEmail = async ({ to, subject, text, html, replyTo }) => {
   const mailOptions = {
     from: `"EduJade" <${config.email.user}>`,
     to,
     subject,
     text,
     html,
+    ...(replyTo ? { replyTo } : {}),
   };
   return await transporter.sendMail(mailOptions);
 };

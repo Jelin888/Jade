@@ -1,0 +1,61 @@
+.fullScreen {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-base);
+  z-index: var(--z-modal);
+  gap: var(--space-md);
+}
+
+.inline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-xl);
+  gap: var(--space-md);
+}
+
+.spinner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sm  { width: 32px; height: 32px; }
+.md  { width: 48px; height: 48px; }
+.lg  { width: 64px; height: 64px; }
+
+.ring, .ring2 {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3px solid transparent;
+}
+
+.ring {
+  border-top-color: var(--primary);
+  animation: spin 0.9s linear infinite;
+}
+
+.ring2 {
+  border-bottom-color: var(--secondary);
+  animation: spin 1.4s linear infinite reverse;
+  opacity: 0.6;
+}
+
+.text {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes pulse {
+  0%, 100% { opacity: 0.6; }
+  50%       { opacity: 1;   }
+}

@@ -21,6 +21,7 @@ export const config = {
     port: process.env.EMAIL_PORT || 587,
     user: process.env.EMAIL_USER,
     pass: process.env.EMAIL_PASS,
+    recipient: process.env.EMAIL_TO || 'jelinjelin888@gmail.com',
   },
   clientUrl: process.env.CLIENT_URL || 'http://localhost:5173',
 };

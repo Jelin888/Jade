@@ -1,4 +1,3 @@
-import mongoose from 'mongoose';
 import connectDB from './config/db.js';
 import User from './models/User.js';
 import Note from './models/Note.js';
@@ -8,8 +7,8 @@ import Order from './models/Order.js';
 const sampleUsers = [
   {
     name: 'Admin User',
-    email: 'admin@edujade.in',
-    password: 'password123',
+    email: 'jelinjelin888@gmail.com',
+    password: 'Jelin_888',
     phone: '9876543210',
     role: 'admin',
     isVerified: true,
@@ -77,10 +76,9 @@ const sampleCourses = [
     price: 1499,
     type: 'paid',
     thumbnail: 'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=80',
-    instructor: 'Dr. A. K. Sharma',
     videos: [
-      { title: 'Intro to Electricity', videoUrl: 'https://www.youtube.com/embed/example1', duration: '45 mins' },
-      { title: 'Ohm’s Law & Resistance', videoUrl: 'https://www.youtube.com/embed/example2', duration: '50 mins' },
+      { title: 'Intro to Electricity', url: 'https://www.youtube.com/embed/example1', duration: '45 mins', isFree: true },
+      { title: 'Ohm’s Law & Resistance', url: 'https://www.youtube.com/embed/example2', duration: '50 mins', isFree: false },
     ],
   },
   {
@@ -91,9 +89,8 @@ const sampleCourses = [
     price: 2499,
     type: 'paid',
     thumbnail: 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=600&q=80',
-    instructor: 'Prof. Rajesh Kumar',
     videos: [
-      { title: 'Limits & Continuity', videoUrl: 'https://www.youtube.com/embed/example3', duration: '60 mins' },
+      { title: 'Limits & Continuity', url: 'https://www.youtube.com/embed/example3', duration: '60 mins', isFree: true },
     ],
   },
 ];
@@ -123,7 +120,7 @@ const importData = async () => {
 
     console.log('🌱 Seeding Courses...');
     for (const c of sampleCourses) {
-      await Course.create({ ...c, createdBy: adminUser._id });
+      await Course.create({ ...c, instructor: adminUser._id, totalVideos: c.videos.length });
     }
 
     console.log('🎉 Data successfully seeded into database!');

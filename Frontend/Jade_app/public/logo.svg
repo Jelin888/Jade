@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 90" width="280" height="90">
+  <defs>
+    <!-- Jade signature Teal-to-Navy gradient -->
+    <linearGradient id="jadeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00c9a7" />
+      <stop offset="35%" stop-color="#009688" />
+      <stop offset="70%" stop-color="#0c3b61" />
+      <stop offset="100%" stop-color="#091833" />
+    </linearGradient>
+    <linearGradient id="leafGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5bf" />
+      <stop offset="100%" stop-color="#00b4d8" />
+    </linearGradient>
+  </defs>
+  <g fill="url(#jadeGradient)" transform="translate(10, 5)">
+    <!-- J dot / leaf -->
+    <path d="M42 22 C42 12, 54 8, 54 18 C54 28, 42 32, 42 22 Z" fill="url(#leafGradient)" />
+    <!-- J stem -->
+    <path d="M48 30 V 55 C48 68, 35 76, 20 74 C8 72, 2 62, 4 52 C5 48, 12 48, 14 52 C15 57, 20 63, 28 63 C38 63, 42 57, 42 50 V 30 Z" />
+    <!-- a -->
+    <path d="M72 40 C85 40, 95 48, 95 60 V 73 H 87 V 67 C83 72, 76 75, 68 75 C56 75, 48 67, 48 57 C48 47, 58 40, 72 40 Z M87 56 C87 48, 77 47, 70 47 C62 47, 56 51, 56 57 C56 63, 62 67, 70 67 C78 67, 87 63, 87 56 Z" />
+    <!-- d -->
+    <path d="M138 20 V 73 H 130 V 67 C126 72, 119 75, 110 75 C97 75, 87 64, 87 51 C87 38, 97 28, 110 28 C119 28, 126 31, 130 36 V 20 Z M130 51 C130 42, 122 36, 112 36 C102 36, 95 42, 95 51 C95 60, 102 67, 112 67 C122 67, 130 60, 130 51 Z" />
+    <!-- e -->
+    <path d="M152 51 C152 38, 163 28, 177 28 C191 28, 201 38, 201 52 V 55 H 160 C161 63, 168 68, 177 68 C185 68, 191 64, 194 59 H 202 C198 69, 189 75, 177 75 C163 75, 152 64, 152 51 Z M160 48 H 193 C192 42, 186 35, 177 35 C168 35, 162 41, 160 48 Z" />
+  </g>
+</svg>

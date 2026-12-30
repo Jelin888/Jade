@@ -10,6 +10,7 @@ const connectDB = async () => {
   } catch (error) {
     console.error(`❌ MongoDB Connection Error: ${error.message}`);
     console.error(`💡 Tip: Make sure MongoDB is running at ${config.mongoUri} or update MONGO_URI in .env with your MongoDB Atlas URI.`);
+    process.exit(1);
   }
 };
 

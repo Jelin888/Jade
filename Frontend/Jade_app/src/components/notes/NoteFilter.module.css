@@ -1,0 +1,81 @@
+.wrapper {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  position: sticky;
+  top: 90px;
+}
+
+.heading {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.group { display: flex; flex-direction: column; gap: var(--space-sm); }
+.label { font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em; }
+
+.input {
+  width: 100%;
+  background: var(--bg-elevated) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-sm) !important;
+  color: var(--text-primary) !important;
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.pill {
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.pill:hover   { border-color: var(--primary); color: var(--primary-light); }
+.pillActive   { background: rgba(108,99,255,0.15); border-color: var(--primary); color: var(--primary-light); }
+
+.typeGroup { display: flex; gap: var(--space-xs); }
+
+.typeBtn {
+  flex: 1;
+  padding: 0.4rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.typeBtn:hover  { border-color: var(--primary); color: var(--primary-light); }
+.typeBtnActive  { background: rgba(108,99,255,0.15); border-color: var(--primary); color: var(--primary-light); }
+
+.resetBtn {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: var(--radius-sm);
+  background: none;
+  border: 1px dashed var(--border);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  margin-top: auto;
+}
+.resetBtn:hover { border-color: var(--accent); color: var(--accent); }

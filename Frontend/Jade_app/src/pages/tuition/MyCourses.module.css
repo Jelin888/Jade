@@ -1,0 +1,25 @@
+.page { display: flex; flex-direction: column; gap: var(--space-xl); }
+.title { font-size: 1.5rem; font-weight: 800; color: var(--text-primary); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--space-xl); }
+.courseItem { position: relative; cursor: pointer; }
+.watchBtn {
+  width: 100%;
+  padding: 0.6rem;
+  background: rgba(108,99,255,0.1);
+  border: 1px solid rgba(108,99,255,0.2);
+  border-top: none;
+  color: var(--primary-light);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  transition: background var(--transition-fast);
+}
+.watchBtn:hover { background: rgba(108,99,255,0.2); }
+.playerLayout { display: flex; flex-direction: column; gap: var(--space-lg); }
+.playerMain { display: flex; flex-direction: column; gap: var(--space-lg); }
+.backBtn { background: none; border: none; color: var(--primary-light); cursor: pointer; font-size: 0.875rem; font-weight: 500; align-self: flex-start; }
+.backBtn:hover { text-decoration: underline; }
+.courseTitle { font-size: 1.2rem; font-weight: 700; color: var(--text-primary); }
+.empty { display: flex; flex-direction: column; align-items: center; gap: var(--space-md); padding: var(--space-3xl); color: var(--text-muted); }
+.empty span { font-size: 3rem; }

@@ -29,7 +29,21 @@ export const getNoteById = async (req, res, next) => {
 
 export const createNote = async (req, res, next) => {
   try {
-    const note = await Note.create({ ...req.body, createdBy: req.user.id });
+    const fileUrl = req.file ? `/uploads/${req.file.filename}` : (req.body.fileUrl || '/uploads/sample_notes.pdf');
+    const price = Number(req.body.price || 0);
+    const type = req.body.type || (price > 0 ? 'paid' : 'free');
+    const description = req.body.description || `Comprehensive notes for ${req.body.title || 'Subject'}`;
+
+    const note = await Note.create({
+      title: req.body.title,
+      description,
+      subject: req.body.subject,
+      class: req.body.class,
+      price,
+      type,
+      fileUrl,
+      createdBy: req.user.id,
+    });
     res.status(201).json({ note });
   } catch (error) {
     next(error);
@@ -38,7 +52,16 @@ export const createNote = async (req, res, next) => {
 
 export const updateNote = async (req, res, next) => {
   try {
-    const note = await Note.findByIdAndUpdate(req.params.id, req.body, { new: true });
+    const updateData = { ...req.body };
+    if (req.file) {
+      updateData.fileUrl = `/uploads/${req.file.filename}`;
+    }
+    if (req.body.price !== undefined) {
+      updateData.price = Number(req.body.price);
+      updateData.type = updateData.price > 0 ? 'paid' : 'free';
+    }
+
+    const note = await Note.findByIdAndUpdate(req.params.id, updateData, { new: true });
     res.json({ note });
   } catch (error) {
     next(error);

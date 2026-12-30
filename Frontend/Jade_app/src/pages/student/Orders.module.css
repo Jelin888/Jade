@@ -1,0 +1,17 @@
+.page { display: flex; flex-direction: column; gap: var(--space-xl); }
+.title { font-size: 1.5rem; font-weight: 800; color: var(--text-primary); }
+.list { display: flex; flex-direction: column; gap: var(--space-md); }
+.orderCard { display: flex; align-items: center; gap: var(--space-md); background: var(--bg-elevated); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: var(--space-lg); transition: border-color var(--transition-fast); }
+.orderCard:hover { border-color: var(--border-hover); }
+.orderIcon { font-size: 2rem; flex-shrink: 0; }
+.orderInfo { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.orderName { font-size: 0.9rem; font-weight: 600; color: var(--text-primary); }
+.orderId, .orderDate { font-size: 0.75rem; color: var(--text-muted); }
+.orderRight { display: flex; flex-direction: column; align-items: flex-end; gap: var(--space-sm); }
+.orderAmount { font-size: 1rem; font-weight: 700; color: var(--text-primary); }
+.status { font-size: 0.7rem; font-weight: 700; padding: 0.15rem 0.6rem; border-radius: var(--radius-full); text-transform: capitalize; }
+.statusPaid    { background: rgba(0,217,184,0.12); color: var(--secondary); }
+.statusPending { background: rgba(245,158,11,0.12); color: #f59e0b; }
+.statusFailed  { background: rgba(255,101,132,0.12); color: var(--accent); }
+.empty { display: flex; flex-direction: column; align-items: center; gap: var(--space-md); padding: var(--space-3xl); color: var(--text-muted); }
+.empty span { font-size: 3rem; }

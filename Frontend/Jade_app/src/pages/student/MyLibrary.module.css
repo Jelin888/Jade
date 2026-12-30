@@ -1,0 +1,6 @@
+.page { display: flex; flex-direction: column; gap: var(--space-xl); }
+.title { font-size: 1.5rem; font-weight: 800; color: var(--text-primary); }
+.subtitle { font-size: 0.9rem; color: var(--text-secondary); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--space-xl); }
+.empty { display: flex; flex-direction: column; align-items: center; gap: var(--space-md); padding: var(--space-3xl); color: var(--text-muted); text-align: center; }
+.empty span { font-size: 3rem; }

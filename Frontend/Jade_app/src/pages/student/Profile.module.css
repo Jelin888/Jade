@@ -1,0 +1,14 @@
+.page { display: flex; flex-direction: column; gap: var(--space-2xl); }
+.title { font-size: 1.5rem; font-weight: 800; color: var(--text-primary); }
+.layout { display: grid; grid-template-columns: 280px 1fr; gap: var(--space-2xl); align-items: start; }
+.avatarCard { background: var(--bg-elevated); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: var(--space-2xl); display: flex; flex-direction: column; align-items: center; gap: var(--space-md); text-align: center; position: sticky; top: var(--space-xl); }
+.avatar { width: 80px; height: 80px; border-radius: 50%; background: var(--gradient-primary); color: #fff; font-size: 2rem; font-weight: 800; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-primary); }
+.name  { font-size: 1.1rem; font-weight: 700; color: var(--text-primary); }
+.email { font-size: 0.8rem; color: var(--text-muted); }
+.roleBadge { font-size: 0.7rem; font-weight: 700; padding: 0.2rem 0.75rem; border-radius: var(--radius-full); background: rgba(108,99,255,0.15); color: var(--primary-light); border: 1px solid rgba(108,99,255,0.3); text-transform: capitalize; }
+.joined { font-size: 0.75rem; color: var(--text-muted); }
+.formCard { background: var(--bg-elevated); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: var(--space-2xl); }
+.formTitle { font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: var(--space-xl); }
+.form { display: flex; flex-direction: column; gap: var(--space-lg); }
+.successMsg { background: rgba(0,217,184,0.1); border: 1px solid rgba(0,217,184,0.3); border-radius: var(--radius-md); padding: 0.75rem 1rem; color: var(--secondary); font-size: 0.875rem; margin-bottom: var(--space-md); }
+@media (max-width: 768px) { .layout { grid-template-columns: 1fr; } .avatarCard { position: static; } }
